@@ -1,9 +1,9 @@
 <p align="center">
-<img src="./img/secure-server.svg" width="420" alt="Ilustração roxa de notebook e servidor seguro"/>
+<img src="./img/secure-server.svg" width="260" alt="Ilustração roxa de notebook e servidor seguro"/>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=BA68C8&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Oi%2C+eu+sou+Larissa+Almeida" alt="Oi, eu sou Larissa Almeida"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=6000&pause=1000&color=BA68C8&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Oi%2C+eu+sou+Larissa+Almeida" alt="Oi, eu sou Larissa Almeida"/>
 </p>
 
 <p align="center">Estudante de ADS na CESAR School · Software, Dados e IA</p>
