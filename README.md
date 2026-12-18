@@ -15,6 +15,7 @@ Transformo problemas reais em software, principalmente com <b>dados e IA</b>. J�
 <p align="center">
 <a href="https://www.linkedin.com/in/larissa-almeida-94982919a"><img src="https://img.shields.io/badge/-LinkedIn-BA68C8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/Larissalmeidaa"><img src="https://img.shields.io/badge/-GitHub-BA68C8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://larissalmeidaa.github.io"><img src="https://img.shields.io/badge/-Portf%C3%B3lio-BA68C8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"/></a>
 </p>
 
 ## 🛠️ Tecnologias & Ferramentas
@@ -66,6 +67,11 @@ Transformo problemas reais em software, principalmente com <b>dados e IA</b>. J�
 
 <img src="https://img.shields.io/badge/%F0%9F%8E%96%EF%B8%8F%20Participante-6B7280?style=flat" alt="Participante"/>
 <img src="https://img.shields.io/badge/Evento-Ideathon%20de%20Acessibilidade-7E3FBF?style=flat&labelColor=555" alt="Evento"/>
+
+### Hackathon Recriando a Cidade | [LocalizAção](https://github.com/i-barbosa/LocalizAcao)
+
+<img src="https://img.shields.io/badge/%F0%9F%8E%96%EF%B8%8F%20Participante-6B7280?style=flat" alt="Participante"/>
+<img src="https://img.shields.io/badge/Evento-Recriando%20a%20Cidade-7E3FBF?style=flat&labelColor=555" alt="Evento"/>
 
 ### Voluntariado em eventos de tecnologia
 
@@ -147,7 +153,15 @@ Transformo problemas reais em software, principalmente com <b>dados e IA</b>. J�
 </p>
 <p>🚧 Em andamento · <a href="https://github.com/Larissalmeidaa/Rory-s-game">Ver repositório →</a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<h3>📍 LocalizAção</h3>
+<p>Feito no Hackathon Recriando a Cidade (Prefeitura do Recife / Emprel): plataforma que transforma a insegurança no trajeto de estudantes em dado, com coleta de relatos e um painel ao vivo pra cidade decidir onde agir. Ouvimos 83 pessoas e 81% não se sentem seguras no caminho pra faculdade. Eu fiz pesquisa de campo, análise de concorrentes e do modelo B2G, slides e pitch.</p>
+<p>
+<img src="https://img.shields.io/badge/Figma%20Make-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma Make"/>
+<img src="https://img.shields.io/badge/Google%20Forms-7248B9?style=flat&logo=googleforms&logoColor=white" alt="Google Forms"/>
+</p>
+<p>🏙️ Hackathon · <a href="https://github.com/i-barbosa/LocalizAcao">Ver repositório →</a> · <a href="https://i-barbosa.github.io/trajeto-seguro-wifi/">Ver protótipo →</a> <sub>(hospedado na conta da colega i-barbosa)</sub></p>
+</td>
 </tr>
 </table>
 
