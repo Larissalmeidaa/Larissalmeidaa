@@ -50,29 +50,28 @@ Transformo problemas reais em software, principalmente com <b>dados e IA</b>. J�
 
 ## 🏆 Reconhecimentos e Eventos
 
-### Hacka Vibes Queer 2026.1 | GAGS
+### Hacka Vibes Queer 2026.1 | [GAGS](https://github.com/alicessena/GAGSHackVibe)
 
-<img src="https://img.shields.io/badge/🏆-Vencedora-FFC107?style=flat-square&labelColor=555" alt="Vencedora"/>
-<img src="https://img.shields.io/badge/Evento-Hacka%20Vibes%20Queer-BA68C8?style=flat-square&labelColor=555" alt="Evento"/>
-<img src="https://img.shields.io/badge/Projeto-GAGS-2563EB?style=flat-square&labelColor=555" alt="Projeto"/>
+<img src="https://img.shields.io/badge/%F0%9F%8F%86%20Vencedora-FFC107?style=flat" alt="Vencedora"/>
+<img src="https://img.shields.io/badge/Evento-Hacka%20Vibes%20Queer-7E3FBF?style=flat&labelColor=555" alt="Evento"/>
+<img src="https://img.shields.io/badge/Organiza%C3%A7%C3%A3o-CIn%20UFPE%20%7C%20CESAR%20School-0A66C2?style=flat&labelColor=555" alt="Organização"/>
 
-### Ideathon de Acessibilidade | DAI
+### Hackathon Avanade | [Azul CRM](https://github.com/nathalialimaa/azul-crm)
 
-<img src="https://img.shields.io/badge/🎖️-Participante-6B7280?style=flat-square&labelColor=555" alt="Participante"/>
-<img src="https://img.shields.io/badge/Evento-Ideathon%20de%20Acessibilidade-BA68C8?style=flat-square&labelColor=555" alt="Evento"/>
-<img src="https://img.shields.io/badge/Projeto-DAI-2563EB?style=flat-square&labelColor=555" alt="Projeto"/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%96%EF%B8%8F%20Participante-6B7280?style=flat" alt="Participante"/>
+<img src="https://img.shields.io/badge/Evento-Hackathon%20Avanade-7E3FBF?style=flat&labelColor=555" alt="Evento"/>
+<img src="https://img.shields.io/badge/Organiza%C3%A7%C3%A3o-Avanade-0A66C2?style=flat&labelColor=555" alt="Organização"/>
 
-### Hackathon Avanade | Azul CRM
+### Ideathon de Acessibilidade | [DAI](https://github.com/wqiluc/Ideathon_Rfec_2026_2_MVP-DAI)
 
-<img src="https://img.shields.io/badge/🎖️-Participante-6B7280?style=flat-square&labelColor=555" alt="Participante"/>
-<img src="https://img.shields.io/badge/Evento-Hackathon%20Avanade-BA68C8?style=flat-square&labelColor=555" alt="Evento"/>
-<img src="https://img.shields.io/badge/Projeto-Azul%20CRM-2563EB?style=flat-square&labelColor=555" alt="Projeto"/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%96%EF%B8%8F%20Participante-6B7280?style=flat" alt="Participante"/>
+<img src="https://img.shields.io/badge/Evento-Ideathon%20de%20Acessibilidade-7E3FBF?style=flat&labelColor=555" alt="Evento"/>
 
 ### Voluntariado em eventos de tecnologia
 
-<img src="https://img.shields.io/badge/🙌-Voluntária-16A34A?style=flat-square&labelColor=555" alt="Voluntária"/>
-<img src="https://img.shields.io/badge/Evento-CESAR%20Beat-BA68C8?style=flat-square&labelColor=555" alt="CESAR Beat"/>
-<img src="https://img.shields.io/badge/Evento-Mangue%20Bit-BA68C8?style=flat-square&labelColor=555" alt="Mangue Bit"/>
+<img src="https://img.shields.io/badge/%F0%9F%99%8C%20Volunt%C3%A1ria-16A34A?style=flat" alt="Voluntária"/>
+<img src="https://img.shields.io/badge/Evento-CESAR%20Beat-7E3FBF?style=flat&labelColor=555" alt="CESAR Beat"/>
+<img src="https://img.shields.io/badge/Evento-Mangue%20Bit-7E3FBF?style=flat&labelColor=555" alt="Mangue Bit"/>
 
 ## 🚀 Projetos em destaque
 
