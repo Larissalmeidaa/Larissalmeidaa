@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./img/secure-server.svg" width="260" alt="Ilustração roxa de notebook e servidor seguro"/>
+<img src="./img/secure-server.svg" width="170" alt="Ilustração roxa de notebook e servidor seguro"/>
 </p>
 
 <p align="center">
