@@ -15,7 +15,7 @@
 
 | Quando | O quê |
 |---|---|
-| `2026.2` | 🏙️ **Residência Tecnológica · Software & IA** · [Porto Digital](https://www.portodigital.org/), com Capgemini e Prefeitura do Recife <br> Projetos: **[GeoLead AI](https://github.com/vdornelass/geolead-ai)** (Salesforce) e **Cadê o Dono** (análise de dados de imóveis abandonados) |
+| `2026.2` | 🏙️ **Residência Tecnológica · Software & IA** · [Porto Digital](https://www.portodigital.org/), com Capgemini e Prefeitura do Recife <br> Projetos: **[GeoLead AI](https://github.com/vdornelass/geolead-ai)** (Salesforce) e **[Cadê o Dono](https://github.com/Fililpe/cade-o-dono)** (mapeamento de imóveis abandonados) |
 | `2026.2` | 🎮 **Projeto Integrador · AI Safety** · CESAR School <br> Líder de Engenharia de Software & QA: requisitos, documento de visão, arquitetura e casos de teste |
 | `2026.1` | 🏆 **Hacka Vibes Queer** · 1ª colocada com o **GAGS** <br> Pesquisa, personas e análise de concorrentes → [ver projeto](#-projetos-em-destaque) |
 | `2026` | 🤝 **Voluntária** · CESAR Beat (maio) e Mangue Bit (setembro) |
@@ -34,7 +34,7 @@
 <img src="https://img.shields.io/badge/Haskell-5D4F85?style=flat&logo=haskell&logoColor=white" alt="Haskell"/>
 <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira"/>
 </p>
-<p>✅ Concluído · <a href="https://github.com/vdornelass/pi2-squad-e7">Ver repositório →</a></p>
+<p>✅ Concluído · <a href="https://github.com/vdornelass/pi2-squad-e7">Ver repositório →</a> <sub>(hospedado na conta do colega vdornelass)</sub></p>
 </td>
 <td width="50%" valign="top">
 <h3>🏳️‍🌈 GAGS</h3>
@@ -57,15 +57,27 @@
 <p>✅ Concluído · <a href="https://github.com/vdornelass/geolead-ai">Ver repositório →</a> <sub>(hospedado na conta do colega vdornelass)</sub></p>
 </td>
 <td width="50%" valign="top">
-<h3>🆔 DAI · Dados de Acessibilidade e Informação</h3>
-<p>Criado em um ideathon de acessibilidade em Recife: uma pulseira ou cartão com QR Code que libera a ficha médica de pessoas com deficiência visual em situações de emergência, com leitura em voz alta por IA.</p>
+<h3>🏚️ Cadê o Dono</h3>
+<p>Plataforma para mapear imóveis fechados e abandonados no Recife, que viram criadouros de Aedes aegypti. Tem fluxos para cidadãos, agentes de campo e gestores. Feito na Residência do Porto Digital, em parceria com a Prefeitura do Recife.</p>
 <p>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
 </p>
-<p>💡 Ideathon · <a href="https://github.com/wqiluc/Ideathon_Rfec_2026_2_MVP-DAI">Ver repositório →</a> <sub>(hospedado na conta do colega wqiluc)</sub></p>
+<p>✅ Concluído · <a href="https://github.com/Fililpe/cade-o-dono">Ver repositório →</a> · <a href="https://cade-o-dono.vercel.app">Ver site →</a> <sub>(hospedado na conta do colega Fililpe)</sub></p>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<h3>✈️ Azul CRM</h3>
+<p>Feito no hackathon da Avanade: plataforma de inteligência de CRM que identifica clientes de alto valor, mostra sinais de evasão e sugere a próxima ação de retenção, com dados públicos da ANAC e clientes sintéticos.</p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+<p>🏆 Hackathon · <a href="https://github.com/nathalialimaa/azul-crm">Ver repositório →</a> <sub>(hospedado na conta da colega Nathalia Lima)</sub></p>
+</td>
 <td width="50%" valign="top">
 <h3>🔐 SOLAIS</h3>
 <p>Módulo de login e autenticação em Python com arquitetura MVC e CRUD em arquivo .txt. Meu primeiro projeto de software maior, feito em equipe com branches e pull requests no GitHub.</p>
@@ -75,6 +87,8 @@
 </p>
 <p>✅ Concluído · <a href="https://github.com/Vini-Lino/Solais">Ver repositório →</a> <sub>(hospedado na conta do colega Vini-Lino)</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🎮 Rory's Game</h3>
 <p>Jogo 2D feito em Python.</p>
@@ -83,6 +97,7 @@
 </p>
 <p>🚧 Em andamento · <a href="https://github.com/Larissalmeidaa/Rory-s-game">Ver repositório →</a></p>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
