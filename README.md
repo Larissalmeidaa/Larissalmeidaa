@@ -1,26 +1,78 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=190&section=header&text=Larissa%20Almeida&fontSize=48&fontAlignY=36&desc=Estudante%20de%20ADS%20%7C%20Software%20%26%20IA&descAlignY=56&animation=fadeIn" alt="Banner com o meu nome" width="100%"/>
-
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=520&lines=Oi!+Eu+sou+a+Larissa;Estudante+de+Analise+e+Desenvolvimento+de+Sistemas;Em+busca+de+estagio+em+tecnologia" alt="Frases sobre mim"/>
+<img src="./img/secure-server.svg" width="420" alt="Ilustração roxa de notebook e servidor seguro"/>
 </p>
 
-## 🙋 Sobre mim
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=BA68C8&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Oi%2C+eu+sou+Larissa+Almeida" alt="Oi, eu sou Larissa Almeida"/>
+</p>
 
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na **[CESAR School](https://www.cesar.school/)**, em Recife · conclusão prevista para `jul/2028`
-- 🎯 Foco: **desenvolvimento de software, dados e IA**
-- 🌱 Vim do interior, passei no vestibular do CESAR e me mudei para Recife para estudar tecnologia. Antes disso, trabalhei na área administrativa
-- 💬 Me pergunte sobre: transição de carreira, hackathons, trabalho em equipe e projetos integradores
+<p align="center">Estudante de ADS na CESAR School · Software, Dados e IA</p>
 
-## 🧭 Formação e experiências
+<p align="center">
+Transformo problemas reais em software, principalmente com <b>dados e IA</b>. Já passei por hackathons, pela residência do Porto Digital e por projetos em equipe, e estou atrás da minha próxima oportunidade em tecnologia.
+</p>
 
-| Quando | O quê |
-|---|---|
-| `2026.2` | 🏙️ **Residência Tecnológica · Software & IA** · [Porto Digital](https://www.portodigital.org/), com Capgemini e Prefeitura do Recife <br> Projetos: **[GeoLead AI](https://github.com/vdornelass/geolead-ai)** (Salesforce) e **[Cadê o Dono](https://github.com/Fililpe/cade-o-dono)** (mapeamento de imóveis abandonados) |
-| `2026.2` | 🎮 **Projeto Integrador · AI Safety** · CESAR School <br> Líder de Engenharia de Software & QA: requisitos, documento de visão, arquitetura e casos de teste |
-| `2026.1` | 🏆 **Hacka Vibes Queer** · 1ª colocada com o **GAGS** <br> Pesquisa, personas e análise de concorrentes → [ver projeto](#-projetos-em-destaque) |
-| `2026` | 🤝 **Voluntária** · CESAR Beat (maio) e Mangue Bit (setembro) |
-| `2026` | 🌐 **Comunidade SWITAB** (Supporting Women in Computing Across Borders) |
-| `2026 – 2028` | 🎓 **ADS** · [CESAR School](https://www.cesar.school/) <br> Destaques: Programação Imperativa e Funcional, IHC, Lógica para Computação, Engenharia de Software |
+<p align="center">
+<a href="https://www.linkedin.com/in/larissa-almeida-94982919a"><img src="https://img.shields.io/badge/-LinkedIn-BA68C8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/Larissalmeidaa"><img src="https://img.shields.io/badge/-GitHub-BA68C8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
+
+## 🛠️ Tecnologias & Ferramentas
+
+<p align="center">
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/SALESFORCE-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce"/>
+<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+<img src="https://img.shields.io/badge/NOTION-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/>
+<img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+</p>
+
+## 🎓 Experiência Acadêmica
+
+[<img align="left" height="64px" width="64px" alt="CESAR School" src="https://www.google.com/s2/favicons?domain=cesar.school&sz=128"/>](https://www.cesar.school/)
+
+**Análise e Desenvolvimento de Sistemas (Graduanda)** \
+[**CESAR School**](https://www.cesar.school/) • Tecnólogo · previsão `jul/2028` \
+`Programação Imperativa e Funcional` • `Engenharia de Software` • `IHC` • `Lógica para Computação` \
+<br/>
+
+[<img align="left" height="64px" width="64px" alt="Porto Digital" src="https://www.google.com/s2/favicons?domain=portodigital.org&sz=128"/>](https://www.portodigital.org/)
+
+**Residência Tecnológica · Software & IA** \
+[**Porto Digital**](https://www.portodigital.org/) • com Capgemini e Prefeitura do Recife · `2026.2` \
+`Salesforce` • `Análise de Dados` • `IA` \
+<br/>
+
+## 🏆 Reconhecimentos e Eventos
+
+### Hacka Vibes Queer 2026.1 | GAGS
+
+<img src="https://img.shields.io/badge/🏆-Vencedora-FFC107?style=flat-square&labelColor=555" alt="Vencedora"/>
+<img src="https://img.shields.io/badge/Evento-Hacka%20Vibes%20Queer-BA68C8?style=flat-square&labelColor=555" alt="Evento"/>
+<img src="https://img.shields.io/badge/Projeto-GAGS-2563EB?style=flat-square&labelColor=555" alt="Projeto"/>
+
+### Ideathon de Acessibilidade | DAI
+
+<img src="https://img.shields.io/badge/🎖️-Participante-6B7280?style=flat-square&labelColor=555" alt="Participante"/>
+<img src="https://img.shields.io/badge/Evento-Ideathon%20de%20Acessibilidade-BA68C8?style=flat-square&labelColor=555" alt="Evento"/>
+<img src="https://img.shields.io/badge/Projeto-DAI-2563EB?style=flat-square&labelColor=555" alt="Projeto"/>
+
+### Hackathon Avanade | Azul CRM
+
+<img src="https://img.shields.io/badge/🎖️-Participante-6B7280?style=flat-square&labelColor=555" alt="Participante"/>
+<img src="https://img.shields.io/badge/Evento-Hackathon%20Avanade-BA68C8?style=flat-square&labelColor=555" alt="Evento"/>
+<img src="https://img.shields.io/badge/Projeto-Azul%20CRM-2563EB?style=flat-square&labelColor=555" alt="Projeto"/>
+
+### Voluntariado em eventos de tecnologia
+
+<img src="https://img.shields.io/badge/🙌-Voluntária-16A34A?style=flat-square&labelColor=555" alt="Voluntária"/>
+<img src="https://img.shields.io/badge/Evento-CESAR%20Beat-BA68C8?style=flat-square&labelColor=555" alt="CESAR Beat"/>
+<img src="https://img.shields.io/badge/Evento-Mangue%20Bit-BA68C8?style=flat-square&labelColor=555" alt="Mangue Bit"/>
 
 ## 🚀 Projetos em destaque
 
@@ -31,7 +83,6 @@
 <p>Jogo educativo de alfabetização em IA, jogável no terminal. Projeto Integrador do 2º período, feito em squad de 8 pessoas, integrando 5 disciplinas. Eu liderei a frente de Engenharia de Software & QA.</p>
 <p>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C"/>
-<img src="https://img.shields.io/badge/Haskell-5D4F85?style=flat&logo=haskell&logoColor=white" alt="Haskell"/>
 <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira"/>
 </p>
 <p>✅ Concluído · <a href="https://github.com/vdornelass/pi2-squad-e7">Ver repositório →</a> <sub>(hospedado na conta do colega vdornelass)</sub></p>
@@ -91,7 +142,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>🎮 Rory's Game</h3>
-<p>Jogo 2D feito em Python.</p>
+<p>Jogo 2D em Python inspirado em Gilmore Girls, onde a Lorelai corre atrás de café.</p>
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
 </p>
@@ -101,24 +152,12 @@
 </tr>
 </table>
 
-## 🛠️ Ferramentas que eu uso
+## 💜 Bora trocar uma ideia?
 
-<img src="https://skillicons.dev/icons?i=c,python,java,haskell,mysql,git,github,figma,notion,jira&perline=10" alt="Minhas tecnologias"/>
+<p align="center"><i>Se quiser falar sobre projetos, hackathons, estudos ou oportunidades, me chama no LinkedIn!</i></p>
 
-## 📜 Estudos e repositórios de aprendizado
+<p align="center">
+<a href="https://www.linkedin.com/in/larissa-almeida-94982919a"><img src="https://img.shields.io/badge/-LinkedIn-BA68C8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
-<details>
-<summary><b>Clique para ver a lista</b></summary>
-<br>
-
-- 🧮 **Programação Imperativa e Funcional (C)** · CESAR School · [repositório](https://github.com/Larissalmeidaa/PIF-cesar-school-ou-programacao-imperativa-funcional-2026.2)
-- 🐍 **Mundos de Python** · Curso em Vídeo (Gustavo Guanabara) · [repositório](https://github.com/Larissalmeidaa/Mundos-Python-Guanabara)
-- ☕ **Formação Full Stack, módulos 1 e 2** (Java, lógica de programação e MySQL) · Treina Recife
-
-</details>
-
-## 📫 Vamos conversar?
-
-<a href="https://www.linkedin.com/in/larissa-almeida-94982919a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" alt="" width="100%"/>
+<p align="center"><sub>Ilustração: Storyset</sub></p>
